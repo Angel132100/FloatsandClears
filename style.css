@@ -1,0 +1,61 @@
+/* Basic Reset and Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding/border are included in element's total width/height */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+header, footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+/* Container for the columns */
+.container {
+    width: 90%;
+    margin: 2rem auto; /* Centers the container on the page */
+    overflow: auto; /* Alternative to clearfix on the parent */
+}
+
+/* Column Styling */
+.col {
+    float: left; /* Aligns columns side-by-side */
+    width: 33.33%; /* Makes each column take up one-third of the container width */
+    padding: 15px;
+    height: 250px; /* Uniform height for visual balance */
+}
+
+.left {
+    background-color: #057ced; /* Unique background color */
+}
+
+.middle {
+    background-color: #a80fd6; /* Unique background color */
+}
+
+.right {
+    background-color: #fb005a; /* Unique background color */
+}
+
+/* Clearfix Utility */
+/* This ensures that elements following the container or the columns do not wrap improperly */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Footer Positioning */
+footer {
+    /* The 'overflow: auto' on the .container handles the flow,
+       but this style ensures the footer itself has top margin for spacing */
+    margin-top: 1rem;
+}
